@@ -1,0 +1,24 @@
+GAME DESIGN, PROGRAMMING AND PIXEL ART
+Watson Luiz Rodrigues Melo (75428) - Dorset College Dublin
+All sprites drawn by hand in Piskel. No AI-generated art.
+
+MUSIC
+"Achaidh Cheide" by Kevin MacLeod (incompetech.com)
+Licensed under Creative Commons: By Attribution 4.0
+creativecommons.org/licenses/by/4.0/
+
+SOUND EFFECTS
+Pixabay (pixabay.com), Pixabay Content License:
+- Launch: "Fast Swoosh" by Universfield
+- Land: "Empty Glass Table Foley Slide 9" by floraphonic
+- Splash: "Tiny Splash" by freesound_community
+- Serve: "Glass Clink" by freesound_community
+- Win: "Level Complete" by Universfield
+- Click: "UI Click Wooden" by Chisper
+
+FONTS
+Press Start 2P by CodeMan38 and Pixelify Sans by Stefie Justprince
+(Google Fonts, SIL Open Font License)
+
+INSPIRATION
+Drag-and-release climbing idea inspired by Kinda Hard Golf.

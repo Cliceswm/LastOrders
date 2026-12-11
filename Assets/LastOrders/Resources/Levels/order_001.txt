@@ -1,0 +1,37 @@
+// Order No. 001 - tutorial order: wide bar tops, one puddle.
+// Map key: X wall, # bar top, ~ puddle, W water, S start, 1-9 customers (highest = goal), . open, - outside
+name: The Snug
+par: 8
+map:
+XXXXXXXXXXXXXXXX
+X..............X
+X..............X
+X.........3....X
+X.......#####..X
+X..............X
+X..............X
+X..............X
+X###...........X
+X..............X
+X..............X
+X..............X
+X.......~~~###.X
+X..............X
+X..............X
+X..2...........X
+X#####.........X
+X..............X
+X..............X
+X..........####X
+X..............X
+X..............X
+X...1..........X
+X.####.........X
+X..............X
+X..............X
+X.........#####X
+X..............X
+X..............X
+XS.............X
+XXXXWWWWWWWWWWWX
+XXXXXXXXXXXXXXXX
